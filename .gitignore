@@ -1,0 +1,31 @@
+# Ambientes virtuais
+venv/
+env/
+.env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Editores e IDEs
+.vscode/
+.idea/
+
+# Dados e logs
+*.log
+*.csv
+*.xlsx
+data/
+
+# Notebooks 
+.ipynb_checkpoints/
+
+# Modelos grandes 
+# models/*.pkl
+
+models/*.pkl
+models/*.joblib
+
