@@ -5,7 +5,7 @@
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.5.0-F7931E?logo=scikit-learn)](https://scikit-learn.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-> **"Colocar um modelo de Machine Learning em produção não precisa ser um bicho de sete cabeças. Esta API serve previsões em menos de 100ms."** 🚀
+> **"Colocar um modelo de Machine Learning em produção não precisa ser um bicho de sete cabeças. Esta API serve previsões em menos de 100ms."** 
 
 ---
 
